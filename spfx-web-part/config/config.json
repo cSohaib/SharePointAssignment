@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "third-task-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/thirdTask/ThirdTaskWebPart.js",
+          "manifest": "./src/webparts/thirdTask/ThirdTaskWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ThirdTaskWebPartStrings": "lib/webparts/thirdTask/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "247cbaec-0c61-4286-9db4-a070d18a9e0d",
+  "alias": "ThirdTaskWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "ThirdTask" },
+    "description": { "default": "ThirdTask description" },
+    "officeFabricIconFontName": "Page",
+    "properties": {
+      "description": "ThirdTask",
+      "listTitle": "ToDoList_20260208_231734",
+      "azureFunctionUrl": "https://<my-function>.azurewebsites.net/api/say"
+    }
+  }]
+}

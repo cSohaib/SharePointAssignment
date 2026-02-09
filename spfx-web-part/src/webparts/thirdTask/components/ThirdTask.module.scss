@@ -1,0 +1,58 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.thirdTask {
+  overflow: hidden;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+.welcomeImage {
+  width: 120px;
+  height: auto;
+  margin-right: 1rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.environment {
+  font-size: 0.875rem;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+  color: var(--bodyText);
+  opacity: 0.8;
+}
+
+.description {
+  margin-top: 0.25rem;
+}
+.content {
+  background: "[theme:neutralLighter, default: #f3f2f1]";
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.meta {
+  margin-bottom: 0.5rem;
+}
+
+.status {
+  margin-top: 0.5rem;
+}
+
+.result {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.error {
+  margin-top: 0.5rem;
+  color: "[theme:errorText, default: #a4262c]";
+}
